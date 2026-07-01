@@ -9,7 +9,7 @@
 <!-- ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) -->
 
-**Problems Solved: `1`**
+**Problems Solved: `2`**
 
 </div>
 
@@ -26,6 +26,7 @@ with the solution and test results.
 
 | # | Problem | Topic |
 |---|---------|-------|
+| 156 | [Implementation of SwiGLU Activation Function](./problems/156-Implementation-of-SwiGLU-Activation-Function) | Activation Functions / Neural Network Primitives |
 | 438 | [Tensor Parallelism All-Reduce Communication Cost](./problems/438-tensor-parallelism-allreduce-communication-cost) | Distributed Training / Communication Cost Modeling |
 
 ## 🗂 Structure
@@ -33,7 +34,8 @@ with the solution and test results.
 ```
 deep-ml-daily/
 ├── problems/
-│   └── 438-tensor-parallelism-allreduce-communication-cost/
+│   ├── 156-Implementation-of-SwiGLU-Activation-Function/
+│   ├── 438-tensor-parallelism-allreduce-communication-cost/
 ├── results/
 └── README.md
 ```
